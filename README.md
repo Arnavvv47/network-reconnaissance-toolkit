@@ -78,10 +78,6 @@ cd network-reconnaissance-toolkit
 
 Install dependencies:
 
-```bash
-pip install -r requirements.txt
-```
-
 Run the scanner:
 
 ```bash
@@ -181,12 +177,6 @@ F
 
 ---
 
-## ⚠️ Disclaimer
 
-This project is intended for **educational purposes** and **authorized security testing only**.
-
-Do **not** scan networks or systems without explicit permission from the owner.
-
----
 
 
